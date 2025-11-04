@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz 2 — Dog breed quiz 2</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <div class="panel" role="main" aria-label="Panel 2">
+      <div class="quiz-wrap" style="width:100%; display:flex; flex-direction:column; align-items:center; gap:18px;">
+        <div class="title-row" style="display:flex; align-items:center; gap:12px;">
+          <div id="hearts-2" aria-hidden="true" style="display:none;"></div>
+          <h1>Dog breed quiz 2</h1>
+        </div>
+
+        <div id="quiz-2" aria-live="polite" style="width:100%; max-width:720px;">
+          <div id="quiz-card-2" style="display:none; background:transparent; padding:18px; border-radius:12px;">
+            <div style="display:flex; gap:14px; align-items:flex-start;">
+              <div style="display:flex; flex-direction:column; gap:12px; align-items:center; width:100%;">
+                <div style="display:flex; justify-content:center; width:100%;">
+                  <div id="images-2" style="display:flex; gap:8px; align-items:center; flex-wrap:wrap; justify-content:center;">
+                    <div class="img-badge"><img id="img-2-0" class="quiz2-img" src="" alt="" style="width:320px; height:200px; object-fit:cover; border-radius:8px; display:none;"/><span class="img-num">1</span></div>
+                    <!-- Quiz 2 uses only one image -->
+                  </div>
+                </div>
+                <p id="question-2" class="lead" style="text-align:center; margin:0;"></p>
+                <input id="answer-input-2" type="text" placeholder="Type your answer and press Enter" style="display:none; margin-top:10px; padding:10px 12px; border-radius:8px; width:70%; border:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.01); color:var(--text);" />
+              </div>
+            </div>
+
+            <div id="answers-2" style="display:none; flex-direction:column; gap:10px; margin-top:12px;"></div>
+
+            <div id="timer-wrap-2" style="margin-top:12px;">
+              <div id="timer-bar-wrap-2" aria-hidden="false" style="background:rgba(255,255,255,0.03); border-radius:8px; height:14px; overflow:hidden;">
+                <div id="timer-bar-2" style="width:100%; height:100%; background:linear-gradient(90deg,#bdbdbd,#ffffff); transition:width 0.2s linear;"></div>
+              </div>
+              <div style="display:flex; justify-content:space-between; margin-top:6px; font-size:0.9rem; color:var(--muted);">
+                <span id="timer-text-2">Time left:</span>
+                <span id="timer-seconds-2">15s</span>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:12px; margin-top:16px; justify-content:flex-end;">
+              <button id="next-btn-2" style="display:none">Next</button>
+              <button id="restart-btn-2" style="display:none">Restart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls" style="width:100%; max-width:720px; display:flex; gap:12px; justify-content:center; margin-top:12px;">
+          <div style="display:flex; flex-direction:column; align-items:center; gap:12px; width:100%;">
+            <button id="start-quiz-2" class="start-large">Start Quiz 2</button>
+            <div style="display:flex; gap:10px;">
+              <div class="aux-item">
+                <button id="aux-1-2">Easy</button>
+              </div>
+              <div class="aux-item">
+                <button id="aux-3-2">Hard</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p id="score-2" class="muted" style="margin-top:12px; display:none"></p>
+
+        <div style="width:100%; display:flex; justify-content:center;">
+          <button onclick="location.href='index.html'">Go back</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

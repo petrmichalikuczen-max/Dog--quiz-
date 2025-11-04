@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panel 3</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <div class="panel" role="main" aria-label="Panel 3">
+      <div style="width:100%; display:flex; flex-direction:column; align-items:center; gap:18px;">
+        <h1>Panel 3</h1>
+        <p class="lead muted">You have been teleported to Panel 3.</p>
+        <div class="controls">
+          <button onclick="location.href='index.html'">Go back</button>
+        </div>
+
+        <!-- New: input area -->
+        <div id="panel3-input-wrap" style="width:100%; max-width:720px; display:flex; gap:10px; align-items:center; justify-content:center; margin-top:12px;">
+          <input id="panel3-input" type="text" placeholder="Type something..." aria-label="Panel 3 input" style="flex:1; padding:10px 12px; border-radius:8px; border:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.01); color:var(--text);" />
+          <button id="panel3-submit" style="padding:10px 14px; border-radius:8px;">Submit</button>
+        </div>
+
+        <p id="panel3-result" class="muted" style="margin-top:8px; display:none;"></p>
+
+        <!-- Persistent output area for API response -->
+        <div id="panel3-output-wrap" style="width:100%; max-width:720px; margin-top:12px; display:flex; flex-direction:column; gap:8px; align-items:stretch;">
+          <label for="panel3-output" class="muted" style="text-align:left;">API Response</label>
+          <pre id="panel3-output" tabindex="0" style="width:100%; min-height:180px; max-height:420px; overflow:auto; padding:12px; border-radius:8px; border:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.01); color:var(--text); white-space:pre-wrap;"></pre>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

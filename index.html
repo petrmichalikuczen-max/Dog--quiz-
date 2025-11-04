@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Black Background Demo</title>
+
+  <!-- Prefer simple, clean font: Noto Sans -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Import map placeholder (useful for adding CDNs later) -->
+  <script type="importmap">
+  {
+    "imports": {}
+  }
+  </script>
+</head>
+<body>
+  <main class="container">
+    <div class="panel" role="region" aria-label="Main panel">
+      <div class="panel-body">
+        <div class="mini-ui clickable" data-target="panel1.html" aria-hidden="false"><p class="mini-text">Dog breed quiz</p></div>
+        <div class="mini-ui clickable" data-target="panel2.html" aria-hidden="false"><p class="mini-text">Dog breed quiz-2</p></div>
+        <div class="mini-ui clickable" data-target="panel3.html" aria-hidden="false"><p class="mini-text">nformation about dogs</p></div>
+        <div class="mini-ui clickable" data-target="panel4.html" aria-hidden="false"><p class="mini-text"></p>Make your day better!</div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
